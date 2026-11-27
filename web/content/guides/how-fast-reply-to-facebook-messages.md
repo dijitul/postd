@@ -119,7 +119,7 @@ Instead of glancing at four apps whenever a notification pings, pick set times: 
 
 ### 5. Put everything in one place
 
-Checking Facebook, Messenger, Instagram and TikTok separately is the main reason messages get missed. Meta Business Suite puts Facebook and Instagram messages and comments together for free. A dedicated inbox adds TikTok comments and a team view. The options are set out in [one inbox for Facebook, Instagram and TikTok messages](/guides/social-media-inbox-small-business).
+Checking Facebook, Messenger, Instagram and TikTok separately is the main reason messages get missed. Meta Business Suite puts Facebook and Instagram messages and comments together for free. A dedicated inbox adds TikTok comments, other networks such as LinkedIn and X, and a team view. The options are set out in [one inbox for Facebook, Instagram and TikTok messages](/guides/social-media-inbox-small-business).
 
 ### 6. Share the load
 
@@ -141,7 +141,7 @@ That is 50 minutes a week saved, about 43 hours a year, from writing your answer
 
 ## Where does Postd Office help?
 
-We make Postd Office, so weigh this accordingly. It is a social inbox for Facebook Page messages and comments, Instagram DMs and comments, and TikTok comments. It drafts a reply to each message from answers you have approved, in your business's voice, so most replies are a quick check and a tap. If it does not know the answer, it leaves the message for a person instead of guessing. Urgent messages jump to the top and email the team. It does not handle TikTok DMs, because TikTok's messaging API is not available to UK-registered accounts.
+We make Postd Office, so weigh this accordingly. It is a social inbox for six networks: Facebook Page messages and comments, Instagram DMs and comments, TikTok comments, LinkedIn Company Page comments, X replies and mentions, and Bluesky DMs, replies and mentions. It drafts a reply to each message from answers you have approved, in your business's voice, so most replies are a quick check and a tap. If it does not know the answer, it leaves the message for a person instead of guessing. Urgent messages jump to the top and email the team. It does not handle TikTok DMs, because TikTok does not let apps access DMs for UK and EU business accounts.
 
 If you only get a handful of messages and only use Facebook and Instagram, the free Meta tools above may be all you need.
 
@@ -152,4 +152,4 @@ If you only get a handful of messages and only use Facebook and Instagram, the f
 3. **Next week:** pick four fixed times a day to check messages, and stick to them.
 4. **After a month:** look at how fast you replied and which enquiries booked. If speed is costing you work, look at a single inbox and a shared rota.
 
-To get Facebook, Instagram and TikTok messages in one place with replies drafted for you, [see how Postd Office works](https://office.postd.uk/?utm_source=postd.uk&utm_medium=guide&utm_campaign=how-fast-reply-to-facebook-messages).
+To get Facebook, Instagram, TikTok, LinkedIn, X and Bluesky messages in one place with replies drafted for you, [see how Postd Office works](https://office.postd.uk/?utm_source=postd.uk&utm_medium=guide&utm_campaign=how-fast-reply-to-facebook-messages).

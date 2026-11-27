@@ -15,7 +15,7 @@ faq:
   - q: "Does Hootsuite have a free plan?"
     a: "Its plans page offers a 14-day free trial on Standard, Professional and Advanced, with daily posting limits during the trial. It does not list a free plan."
   - q: "What is the cheapest alternative to Hootsuite?"
-    a: "For posting, Buffer and Publer start at about £3.80 a month per channel or account. For replying, Meta Business Suite has a free inbox for Facebook and Instagram, though it does not cover TikTok."
+    a: "For posting, Buffer and Publer start at about £3.80 a month per channel or account. For replying, Meta Business Suite has a free inbox for Facebook and Instagram, though it does not cover TikTok, LinkedIn or X."
   - q: "Does Hootsuite post to Google Business Profile?"
     a: "Through an app. Hootsuite's app directory lists a free Google Business Profile app, made by a partner called AOT, for posting updates and replying to reviews, and Google reviews were added to Hootsuite's Inbox in April 2026."
   - q: "Can I replace Hootsuite with two cheaper tools?"
@@ -86,11 +86,11 @@ This is the half people forget when they cancel. If customers message you on Fac
 |---|---|---|---|
 | [Meta Business Suite](https://www.facebook.com/business/tools/meta-business-suite) | Free | Facebook and Instagram | Meta's own tool. No TikTok, no Google |
 | Buffer community features | Included, with limits on the free plan | Comments on supported channels | Lighter than a full inbox |
-| [Postd Office](https://office.postd.uk/#pricing) (ours) | £49 a month plus VAT | Facebook messages and comments, Instagram DMs and comments, TikTok comments | Unlimited team seats, AI drafts replies for approval |
+| [Postd Office](https://office.postd.uk/#pricing) (ours) | £49 a month plus VAT | Six networks: Facebook and Instagram DMs and comments, TikTok and LinkedIn Page comments, X and Bluesky replies and mentions, Bluesky DMs | Unlimited team seats, AI drafts replies for approval |
 
 **Meta Business Suite** is the free starting point and perfectly fine if Facebook and Instagram are your only channels and the volume is manageable.
 
-**Postd Office**, our other product, puts Facebook Page messages and comments, Instagram DMs and comments, and TikTok comments in one inbox. It drafts every reply in your voice using only answers you have approved, and leaves anything it does not know for a person. Nothing goes out until it is approved. It flags spam, scams and abuse, translates messages both ways, and includes unlimited team seats, so nobody needs the Facebook password. TikTok DMs are not included because TikTok does not offer an API for them. The Head Office plan, £99 a month plus VAT, adds publishing to Facebook, Instagram and TikTok. There is no free trial, but there is a 30-day money-back guarantee.
+**Postd Office**, our other product, puts Facebook Page messages and comments, Instagram DMs and comments, TikTok comments, LinkedIn Company Page comments, X replies and mentions, and Bluesky DMs, replies and mentions in one inbox. It drafts every reply in your voice using only answers you have approved, and leaves anything it does not know for a person. Nothing goes out until it is approved. It flags spam, scams and abuse, translates messages both ways, and includes unlimited team seats, so nobody needs the Facebook password. TikTok DMs are not included because TikTok does not let apps access DMs for UK and EU business accounts, and there are no X DMs. The Head Office plan, £99 a month plus VAT, adds publishing to all six networks. There is no free trial, but there is a 30-day money-back guarantee.
 
 For more on how a shared inbox works, see [one inbox for Facebook, Instagram and TikTok messages](/guides/social-media-inbox-small-business).
 
@@ -120,7 +120,7 @@ The cheapest tool bill is Buffer plus Meta's free inbox, and if your team is hap
 - **You want Hootsuite, just cheaper:** Buffer Team, or Publer.
 - **Approvals with clients matter most:** Planable.
 - **You only need Facebook and Instagram replies:** Meta Business Suite.
-- **You want replies drafted for you across Facebook, Instagram and TikTok:** Postd Office.
+- **You want replies drafted for you across Facebook, Instagram, TikTok, LinkedIn, X and Bluesky:** Postd Office.
 - **You want the posts written:** postd for Google, Facebook, LinkedIn and X.
 - **You genuinely use listening and reports:** stay on Hootsuite, or compare Sprout Social.
 

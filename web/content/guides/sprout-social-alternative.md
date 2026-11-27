@@ -22,7 +22,7 @@ faq:
     a: "When you need its reporting, listening and approval workflows across many profiles, with a marketing team that will use them. For a local business with a couple of people answering messages, it is usually more tool than you need."
 ---
 
-The best Sprout Social alternatives for a small business depend on which half of Sprout you need. For publishing posts, postd writes and schedules posts to Google Business Profile, Facebook, LinkedIn and X from about £15 a month. For the inbox, Postd Office handles Facebook, Instagram and TikTok messages and comments with unlimited seats from £49 a month. Meta Business Suite is free if you only need Facebook and Instagram. Sprout is still the better pick for a marketing team that needs serious reporting and listening.
+The best Sprout Social alternatives for a small business depend on which half of Sprout you need. For publishing posts, postd writes and schedules posts to Google Business Profile, Facebook, LinkedIn and X from about £15 a month. For the inbox, Postd Office handles comments and DMs from Facebook, Instagram, TikTok, LinkedIn, X and Bluesky with unlimited seats from £49 a month. Meta Business Suite is free if you only need Facebook and Instagram. Sprout is still the better pick for a marketing team that needs serious reporting and listening.
 
 We make both postd and Postd Office, so we are not neutral. I have set out what Sprout does better as clearly as what it costs.
 
@@ -90,7 +90,7 @@ Buffer, Publer and others schedule posts you have written across many networks f
 
 ### Postd Office
 
-Postd Office is our inbox product, at office.postd.uk. It puts **Facebook Page messages and comments, Instagram DMs and comments, and TikTok comments** in one place. TikTok DMs are not included, because TikTok does not offer an API for them.
+Postd Office is our inbox product, at office.postd.uk. It puts **Facebook Page messages and comments, Instagram DMs and comments, TikTok comments, LinkedIn Company Page comments, X replies and mentions, and Bluesky DMs, replies and mentions** in one place. TikTok DMs are not included, because TikTok does not let apps access DMs for UK and EU business accounts, and there are no X DMs or LinkedIn Page messages.
 
 What it does differently from Sprout:
 
@@ -99,9 +99,9 @@ What it does differently from Sprout:
 - **Flags abuse, spam, scams and threats**, hides comments in a tap, and moves urgent items to the top and emails the team.
 - **Unlimited team seats** with owner and agent roles and an activity log. Nobody needs the Facebook password.
 
-Plans are Sorting Office £49 a month (the inbox) and Head Office £99 a month (adds a publisher for Facebook, Instagram and TikTok), plus VAT. One brand per plan, with a fair-use limit on AI-handled messages. There is no free trial, but there is a 30-day money-back guarantee.
+Plans are Sorting Office £49 a month (the inbox) and Head Office £99 a month (adds a publisher for all six networks), plus VAT. One brand per plan, with a fair-use limit on AI-handled messages. There is no free trial, but there is a 30-day money-back guarantee.
 
-What it does not do: it has no LinkedIn or X inbox, does not handle Google reviews, and has nothing like Sprout's reporting or listening.
+What it does not do: it does not handle Google reviews, LinkedIn Page messages or X DMs, and has nothing like Sprout's reporting or listening.
 
 ### Meta Business Suite inbox
 
@@ -115,11 +115,12 @@ Free for Messenger, Instagram DMs and comments, with basic automated replies. Go
 | Priced | Per seat | Per plan | Per plan, unlimited seats |
 | Price | About £149 a seat a month + VAT | £15 to £59 a month + VAT | £49 or £99 a month + VAT |
 | Publishes to Google Business Profile | Yes | Yes | No |
-| Publishes to LinkedIn and X | Yes | Yes | No |
+| Publishes to LinkedIn and X | Yes | Yes | Yes, on Head Office |
 | Publishes to Instagram and TikTok | Yes | No | Yes, on Head Office |
 | Writes the posts for you | AI assistance | Yes, from your website and reviews | Tailored captions per network on Head Office |
 | Facebook and Instagram inbox | Yes | No | Yes |
 | TikTok comments | TikTok is a listed network | No | Yes |
+| LinkedIn and X inbox | Yes | No | LinkedIn Page comments, X replies and mentions |
 | Google reviews | Yes | No | No |
 | AI help with replies | AI reply help on Advanced | No | Drafts every reply, only from your approved answers |
 | Reporting and listening | Strong | Not its job | Activity log, not marketing reports |

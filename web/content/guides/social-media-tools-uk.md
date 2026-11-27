@@ -166,7 +166,7 @@ Posting is half the job. The other half is everything that comes back: Facebook 
 - Meta Business Suite has a free inbox for Facebook and Instagram.
 - postd does not handle replies at all.
 
-That is why we built a second product. **Postd Office** is a separate inbox for Facebook Page messages and comments, Instagram DMs and comments, and TikTok comments (TikTok does not offer an API for DMs, so those are not included). It drafts each reply in your voice from answers you have approved, and nothing is sent until you approve it. It costs £49 a month plus VAT. There is more on how a shared inbox works in [one inbox for Facebook, Instagram and TikTok messages](/guides/social-media-inbox-small-business).
+That is why we built a second product. **Postd Office** is a separate inbox for six networks: Facebook Page messages and comments, Instagram DMs and comments, TikTok comments, LinkedIn Company Page comments, X replies and mentions, and Bluesky DMs, replies and mentions (TikTok does not let apps access DMs for UK and EU business accounts, so those are not included). It drafts each reply in your voice from answers you have approved, and nothing is sent until you approve it. It costs £49 a month plus VAT. There is more on how a shared inbox works in [one inbox for Facebook, Instagram and TikTok messages](/guides/social-media-inbox-small-business).
 
 ## How to choose: a quick decision guide
 

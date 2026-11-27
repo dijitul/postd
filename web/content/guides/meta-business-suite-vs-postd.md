@@ -110,7 +110,7 @@ It is worth paying when:
 - **Nobody has time to write.** If posts only happen when the owner finds a spare evening, they mostly do not happen.
 - **You want the posts to come from what you actually do.** postd works through your website one page at a time and quotes your real reviews, so posts stay specific.
 
-If Instagram is your main channel and you want help there, our sister product Postd Office includes a publisher for Facebook, Instagram and TikTok on its Head Office plan, alongside an inbox for messages and comments.
+If Instagram is your main channel and you want help there, our sister product Postd Office includes a publisher for Facebook, Instagram, TikTok, LinkedIn, X and Bluesky on its Head Office plan, alongside an inbox for messages and comments.
 
 ## How much time does each option take? A worked example
 

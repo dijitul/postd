@@ -63,7 +63,7 @@ These are the reasons owners give us, and they are mostly about fit rather than 
 | ManyChat | Chat automation and comment-to-DM flows | Pro from $29 a month billed annually, $39 monthly (about £22 to £29) | Creators, shops, campaign-led businesses | Answering everyday questions without building flows |
 | Meta Business Suite automations | Free instant reply, away message, FAQ replies and keyword replies for Facebook and Instagram | Free | Simple acknowledgements and fixed answers | Comment-to-DM, TikTok, anything that needs judgement |
 | Chatfuel | Chat automation for Instagram, Facebook and WhatsApp, similar territory to ManyChat | Free plan plus paid plans; see [Chatfuel's plans](https://chatfuel.com/docs/billing/chatfuel-plans-and-pricing), as review sites disagree on current prices | People who want a ManyChat-style builder from a different vendor | Same as ManyChat |
-| Postd Office (ours) | A social inbox for Facebook messages and comments, Instagram DMs and comments, TikTok comments, with AI drafted replies from your approved answers | £49 a month + VAT, unlimited seats | Local businesses and small teams answering real customer questions | Comment-to-DM campaigns, WhatsApp, TikTok DMs |
+| Postd Office (ours) | A social inbox for six networks (Facebook and Instagram DMs and comments, TikTok and LinkedIn Page comments, X and Bluesky replies and mentions, Bluesky DMs), with AI drafted replies from your approved answers | £49 a month + VAT, unlimited seats | Local businesses and small teams answering real customer questions | Comment-to-DM campaigns, WhatsApp, TikTok and X DMs |
 | Agorapulse | Social media suite with shared inbox, scheduling and reports | Standard $79 a user a month billed annually, $99 monthly ([pricing](https://www.agorapulse.com/pricing/)), about £60 to £75 a user | Marketing teams that need inbox, publishing and reports | Owners who only need replies |
 
 Dollar prices are converted at about 75p to the dollar and exclude VAT.
@@ -80,7 +80,7 @@ If your social media is campaign-led (launches, giveaways, lead magnets, "commen
 
 When most of your messages are real people asking real questions: quotes, availability, opening hours, "do you cover my area?", complaints. That is what Postd Office is built for. It drafts each reply in your business's voice, using only answers you have approved, and leaves the message for a person if it does not know. Every reply is a draft until approved, and you can switch on autopilot one approved answer at a time, say for opening hours and parking only. It also translates messages both ways, flags abuse, spam and scams, and puts urgent messages at the top with an email to the team.
 
-What it does not do: comment-to-DM campaigns, flow building, WhatsApp, or TikTok DMs (TikTok's messaging API is not available to UK-registered accounts). One brand per plan. No free trial, but a 30-day money-back guarantee you can claim from the Billing page.
+What it does not do: comment-to-DM campaigns, flow building, WhatsApp, or TikTok DMs (TikTok does not let apps access DMs for UK and EU business accounts). One brand per plan. No free trial, but a 30-day money-back guarantee you can claim from the Billing page.
 
 ## How do the costs compare for a typical local business?
 

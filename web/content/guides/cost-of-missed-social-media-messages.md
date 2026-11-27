@@ -137,9 +137,9 @@ For most single-person businesses with one or two platforms, the free fixes are 
 
 ## Where Postd Office fits
 
-We make Postd Office, so this is our own product. It brings Facebook Page messages and comments, Instagram DMs and comments, and TikTok comments into one inbox, so comments on old posts and message requests are not left behind. It drafts a reply to each message from answers you have approved, urgent messages jump the queue and email the team, and you can add as many team members as you like. Every reply is a draft until a person approves it.
+We make Postd Office, so this is our own product. It brings Facebook Page messages and comments, Instagram DMs and comments, TikTok comments, LinkedIn Company Page comments, X replies and mentions, and Bluesky DMs, replies and mentions into one inbox, so comments on old posts and message requests are not left behind. It drafts a reply to each message from answers you have approved, urgent messages jump the queue and email the team, and you can add as many team members as you like. Every reply is a draft until a person approves it.
 
-Sorting Office is £49 a month plus VAT. Using the plumber example above, it pays for itself if it saves one extra job every couple of months. If your count comes back near zero, you do not need it. It also does not cover TikTok DMs (TikTok has no API for them), WhatsApp, email or phone calls.
+Sorting Office is £49 a month plus VAT. Using the plumber example above, it pays for itself if it saves one extra job every couple of months. If your count comes back near zero, you do not need it. It also does not cover X DMs, TikTok DMs (TikTok does not let apps access DMs for UK and EU business accounts), WhatsApp, email or phone calls.
 
 If the bigger problem is finding time for social media at all, not just the inbox, [a weekly social media routine for a small business](/guides/social-media-routine-small-business) is a good next read.
 

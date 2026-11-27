@@ -21,13 +21,26 @@
 
 - It does not post to Instagram or TikTok.
 - It does not post to personal LinkedIn profiles, only to LinkedIn Company Pages. This is a LinkedIn API restriction.
-- It is not a social inbox, comment manager or social listening tool.
+- It is not a social inbox, comment manager or social listening tool. That is Postd Office, below.
 - It is not an image or video design tool. Posts are text-first.
 - It is not an enterprise tool for large marketing teams managing hundreds of brands. It suits a single small business that wants posting handled, and small agencies or multi-site owners looking after a handful of locations from one account.
 
 ## How postd.uk differs from schedulers such as Buffer, Hootsuite or Later
 
 Schedulers publish posts you have already written. postd.uk writes the posts for you from your own website and reviews, then schedules and publishes them. The owner's job shrinks to an optional approval tap. It is UK-built, writes in UK English, and treats Google Business Profile as a first-class channel rather than an add-on, because for a local business the Google profile is often seen by more customers than any social feed.
+
+## Postd Office (sister product)
+
+Postd Office (https://office.postd.uk) is a separate product from the same team, with its own sign-up. It handles what comes back after posts go out: one inbox for six networks.
+
+- Facebook: Page Messenger messages and Page comments. Reply, hide and delete comments.
+- Instagram: DMs and comments, for a business or creator account linked to a Facebook Page. Reply, hide and delete.
+- TikTok: comments only. TikTok does not let apps access DMs for UK and EU business accounts. Reply, hide and delete.
+- LinkedIn: Company Pages only, not personal profiles. Comments on the Page's posts, replied to as the Page, and deleted (LinkedIn's API has no hide). No Page messages.
+- X: replies and mentions, no DMs. Reply, and hide replies under the account's own posts.
+- Bluesky: replies, mentions and DMs (if DM access is allowed when the app password is created). Reply, and hide replies under the account's own posts.
+- AI drafts replies in the business's voice from answers the business has approved, with automatic translation both ways, abuse, spam, scam and threat flagging, optional autopilot per approved answer, unlimited team seats and an activity log.
+- Plans: Sorting Office (the inbox) £49 a month + VAT; Head Office £99 a month + VAT adds the Publisher (write once, tailored captions, hashtags and mentions per network, staggered, scheduled up to 30 days ahead). Each plan covers one brand. 30-day money-back guarantee.
 
 ## Pages
 

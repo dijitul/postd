@@ -11,7 +11,7 @@ product: office
 primaryKeyword: "meta business suite inbox alternative"
 faq:
   - q: "Is Meta Business Suite inbox good enough for a small business?"
-    a: "For many, yes. If you only use Facebook and Instagram, get a modest number of messages and one or two people answer them, it is free and does the basics well. It falls short when you need TikTok, a larger team or help writing replies."
+    a: "For many, yes. If you only use Facebook and Instagram, get a modest number of messages and one or two people answer them, it is free and does the basics well. It falls short when you need TikTok, LinkedIn, X or Bluesky, a larger team or help writing replies."
   - q: "Does Meta Business Suite show TikTok messages?"
     a: "No. Meta Business Suite only covers Meta's own platforms: Facebook, Instagram and, if connected, WhatsApp. For TikTok comments you need the TikTok app or a third-party inbox."
   - q: "What is the cheapest alternative to Meta Business Suite inbox?"
@@ -22,7 +22,7 @@ faq:
     a: "Yes. Connecting a third-party inbox does not switch off Meta Business Suite. Just agree in the team which one you reply from, or two people will end up answering the same customer."
 ---
 
-Meta Business Suite's inbox is free and brings Facebook Page messages and comments together with Instagram DMs and comments, which is enough for a lot of small businesses. What it misses: TikTok altogether, replies that use your own information rather than fixed text, and simple team access for staff who do not want to wrestle with Meta's permissions. The alternatives range from per-user social media suites such as Agorapulse and Sprout Social (roughly £60 to £150 a user a month at current rates) to inboxes built for small businesses, such as our own Postd Office at £49 a month + VAT.
+Meta Business Suite's inbox is free and brings Facebook Page messages and comments together with Instagram DMs and comments, which is enough for a lot of small businesses. What it misses: TikTok and every other non-Meta network, replies that use your own information rather than fixed text, and simple team access for staff who do not want to wrestle with Meta's permissions. The alternatives range from per-user social media suites such as Agorapulse and Sprout Social (roughly £60 to £150 a user a month at current rates) to inboxes built for small businesses, such as our own Postd Office at £49 a month + VAT.
 
 We make Postd Office, so this guide says plainly when the free option, or someone else's tool, is the better choice.
 
@@ -45,7 +45,7 @@ These are the gaps that come up most often when small businesses ask us about al
 
 ### 1. No TikTok
 
-Meta Business Suite only covers Meta's platforms. If you post on TikTok, its comments live in the TikTok app, so you are back to checking two places. For a salon or café that gets a lot of comments on TikTok videos, this is the main reason to look elsewhere.
+Meta Business Suite only covers Meta's platforms. If you post on TikTok, its comments live in the TikTok app, so you are back to checking two places, and the same goes for LinkedIn, X and Bluesky. For a salon or café that gets a lot of comments on TikTok videos, this is the main reason to look elsewhere.
 
 ### 2. Automatic replies are fixed text
 
@@ -74,7 +74,7 @@ Meta updates Business Suite often, and features move. It also has bad days: in M
 | Tool | Covers | Price (checked November 2026) | Best for | Watch out for |
 |---|---|---|---|---|
 | Meta Business Suite | Facebook, Instagram, WhatsApp | Free | Meta-only businesses with light volume | Gaps above |
-| Postd Office (ours) | Facebook messages and comments, Instagram DMs and comments, TikTok comments | £49 a month + VAT, unlimited seats | Owners and small teams who want replies drafted from approved answers | One brand per plan, no TikTok DMs, no WhatsApp |
+| Postd Office (ours) | Six networks: Facebook and Instagram DMs and comments, TikTok and LinkedIn Page comments, X and Bluesky replies and mentions, Bluesky DMs | £49 a month + VAT, unlimited seats | Owners and small teams who want replies drafted from approved answers | One brand per plan, no TikTok or X DMs, no WhatsApp |
 | Agorapulse | Most networks, plus publishing and reports | Standard $79 a user a month billed annually, $99 monthly ([pricing](https://www.agorapulse.com/pricing/)), about £60 to £75 a user | Marketing teams wanting inbox, scheduling and reports together | Per-user pricing adds up for a team |
 | Sprout Social | Most networks, plus publishing, reports and listening | Essentials $79 a seat a month billed annually, Standard $199 a seat ([pricing](https://sproutsocial.com/pricing/)), about £60 and £150 a seat | Larger teams and agencies | Expensive for a single local business |
 | NapoleonCat | Facebook, Instagram, TikTok and others, with auto-moderation | Depends on users and profiles, see [NapoleonCat pricing](https://napoleoncat.com/pricing/); 14-day free trial | Businesses with lots of comments to moderate | Check which plan includes the inbox before you buy |
@@ -101,7 +101,9 @@ When you are a small business with a few people who all help answer messages, an
 | Facebook messages and comments | Yes | Yes |
 | Instagram DMs and comments | Yes | Yes |
 | TikTok comments | No | Yes |
-| TikTok DMs | No | No (TikTok's messaging API is not available to UK accounts) |
+| TikTok DMs | No | No (TikTok does not let apps access DMs for UK and EU business accounts) |
+| LinkedIn Company Page comments | No | Yes |
+| X and Bluesky replies and mentions | No | Yes, plus Bluesky DMs |
 | WhatsApp | Yes | No |
 | Automatic replies | Fixed text: instant reply, away, FAQs, keywords | AI drafts from answers you approve; autopilot off by default, switched on one approved answer at a time |
 | If it does not know | Sends nothing, or your fixed text | Leaves the message for a person |
@@ -134,4 +136,4 @@ Saved: 2 hours a week x £35 = £70 a week, about £303 a month (£70 x 52 ÷ 12
 3. **Match the gap to a tool:** reporting and scheduling across many networks points to Agorapulse or Sprout Social; heavy comment moderation to NapoleonCat; quick, correct replies for a small team to Postd Office.
 4. **Keep an eye on speed:** whatever you choose, aim for the targets in [how fast you should reply to Facebook and Instagram messages](/guides/how-fast-reply-to-facebook-messages).
 
-If Meta Business Suite is no longer enough and you want Facebook, Instagram and TikTok in one inbox, [see Postd Office](https://office.postd.uk/?utm_source=postd.uk&utm_medium=guide&utm_campaign=meta-business-suite-inbox-alternative).
+If Meta Business Suite is no longer enough and you want Facebook, Instagram, TikTok, LinkedIn, X and Bluesky in one inbox, [see Postd Office](https://office.postd.uk/?utm_source=postd.uk&utm_medium=guide&utm_campaign=meta-business-suite-inbox-alternative).

@@ -19,7 +19,7 @@ faq:
   - q: "Should a business reply to every TikTok comment?"
     a: "No. Reply to questions, complaints and anyone who sounds like a customer. A heart or nothing at all is fine for emojis, jokes and general chat, and trolls are best removed or ignored rather than argued with."
   - q: "Can Postd Office reply to TikTok direct messages?"
-    a: "No. Postd Office handles TikTok comments, but not TikTok DMs, because TikTok does not offer an API that lets other tools read or send them. DMs have to be answered in the TikTok app."
+    a: "No. Postd Office handles TikTok comments, but not TikTok DMs, because TikTok does not let apps access DMs for UK and EU business accounts. DMs have to be answered in the TikTok app."
 ---
 
 Managing TikTok comments as a small business comes down to three jobs: answer the comments that are really customer enquiries, let TikTok's filters catch the abuse and spam, and stop worrying about the rest. Questions about prices, areas and availability come first, ideally the same day. Jokes, emojis and "first!" can be left alone. TikTok's own keyword filters and Creator Care Mode do most of the clearing up if you set them once.
@@ -117,7 +117,7 @@ Cutting that down is mostly about batching:
 
 The awkward bit for most small businesses is that TikTok is one inbox among several. Facebook messages, Facebook comments, Instagram DMs, Instagram comments and TikTok comments all arrive in different apps, and each one wants checking. We cover how to bring them together in [one inbox for Facebook, Instagram and TikTok messages](/guides/social-media-inbox-small-business), and how quickly each kind of message really needs an answer in [how fast should a business reply to Facebook and Instagram messages](/guides/how-fast-reply-to-facebook-messages).
 
-We make Postd Office, so take this as our description of our own product. It puts TikTok comments in the same inbox as Facebook and Instagram messages and comments, drafts a reply to each one from answers you have approved, flags abuse, spam and scams, and lets you hide a comment in a tap. Every reply is a draft until you approve it. It does not handle TikTok direct messages, because TikTok does not offer an API for them, so those still need the TikTok app.
+We make Postd Office, so take this as our description of our own product. It puts TikTok comments in the same inbox as Facebook and Instagram messages and comments, LinkedIn Company Page comments, and X and Bluesky replies and mentions, drafts a reply to each one from answers you have approved, flags abuse, spam and scams, and lets you hide a comment in a tap. Every reply is a draft until you approve it. It does not handle TikTok direct messages, because TikTok does not let apps access DMs for UK and EU business accounts, so those still need the TikTok app.
 
 If TikTok is your only busy channel and you get a handful of comments a week, the TikTok app on its own is fine. A tool earns its keep when you are juggling several platforms or several people answering.
 

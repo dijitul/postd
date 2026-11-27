@@ -53,14 +53,21 @@ Body: open with a 2 to 4 sentence direct answer (AI engines and featured snippet
 - Link: `/register?utm_source=postd.uk&utm_medium=guide&utm_campaign=<slug>`; pricing `/#pricing`.
 
 **Postd Office** (handles what comes back: messages and comments), at office.postd.uk
-- One inbox for Facebook Page messages and comments, Instagram DMs and comments, and TikTok comments. TikTok DMs are not supported because TikTok offers no API for them; say so.
+- One inbox for six networks (since November 2026; it launched with three):
+  - Facebook: Page Messenger messages and Page comments. Reply, hide, delete.
+  - Instagram: DMs and comments (business or creator account linked to a Facebook Page). Reply, hide, delete.
+  - TikTok: comments only. TikTok does not let apps access DMs for UK and EU business accounts; say so. Reply, hide, delete.
+  - LinkedIn: Company Pages only, not personal profiles. Comments on the Page's posts, reply as the Page, delete (LinkedIn's API has no hide). No Page messages. Commenters show as "LinkedIn member" (the API gives no name). Owners reconnect every 60 days (LinkedIn's rule).
+  - X: replies and mentions, no DMs. Reply, and hide replies under the account's own posts.
+  - Bluesky: replies, mentions and DMs (if the owner allows DM access when creating the app password). Reply, and hide replies under own posts. Connects with handle and app password, no approval needed.
+  - So DMs: Facebook, Instagram, Bluesky. Comments, replies or mentions: all six.
 - AI drafts every reply in the business's voice, only from answers the business has approved; if it does not know, it leaves the message for a person. Every reply is a draft until approved. Autopilot is off by default and switched on one approved answer at a time.
 - Automatic translation both ways (message shown in English, reply sent in their language with an English copy).
 - Flags abuse, spam, scams and threats; hide comments in a tap; urgent items jump the queue and email the team.
 - Unlimited team seats, owner and agent roles, activity log. Nobody needs the Facebook password.
-- Sorting Office £49/month (the inbox). Head Office £99/month (adds the Publisher: write once, tailored captions, hashtags and mentions per network, staggered posting, schedule up to 30 days ahead, for Facebook, Instagram and TikTok). + VAT, annual = 2 months free. One brand per plan. Fair-use limit on AI-handled messages.
+- Sorting Office £49/month (the inbox). Head Office £99/month (adds the Publisher: write once, tailored captions, hashtags and mentions per network, staggered posting, schedule up to 30 days ahead, for all six networks: Facebook text, photos, video; Instagram and TikTok photos, video; LinkedIn text, photos, video; X and Bluesky text, up to 4 photos or a video). One brand per plan means one account on each network. + VAT, annual = 2 months free. One brand per plan. Fair-use limit on AI-handled messages.
 - No free trial; 30-day money-back guarantee (self-serve refund of the first payment from the Billing page).
 - Separate sign-up from postd.uk. UK-run by dijitul, hosted in the UK and EU, AI processing by Anthropic, messages kept 12 months, GDPR: the business is controller, we are processor.
 - Link: `https://office.postd.uk/?utm_source=postd.uk&utm_medium=guide&utm_campaign=<slug>`; pricing `https://office.postd.uk/#pricing`.
 
-**How they fit together:** postd puts posts out (Google, Facebook, LinkedIn, X), Postd Office deals with what comes back (DMs and comments on Facebook, Instagram, TikTok) and, on Head Office, publishes to Facebook, Instagram and TikTok. Articles with `product: both` should explain which one suits whom.
+**How they fit together:** postd puts posts out (Google, Facebook, LinkedIn, X), Postd Office deals with what comes back (comments and DMs on Facebook, Instagram, TikTok, LinkedIn, X and Bluesky) and, on Head Office, publishes to all six. Articles with `product: both` should explain which one suits whom.

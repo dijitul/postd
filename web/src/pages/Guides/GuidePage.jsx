@@ -250,7 +250,7 @@ export default function GuidePage() {
                 <div className="bg-white rounded-2xl border border-line p-5">
                   <p className="font-display font-bold text-navy-900 mb-2">Answer every DM from one inbox</p>
                   <p className="text-sm text-slate-600 mb-4">
-                    Postd Office: Facebook, Instagram and TikTok messages and comments, with replies ready to send.
+                    Postd Office: comments and DMs from Facebook, Instagram, TikTok, LinkedIn, X and Bluesky, with replies ready to send.
                   </p>
                   <a
                     href={officeHref(guide.slug, 'guide-sidebar')}

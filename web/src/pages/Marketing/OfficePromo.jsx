@@ -11,7 +11,8 @@ export const OFFICE_URL = 'https://office.postd.uk'
 export const OFFICE_PRICING_URL = `${OFFICE_URL}/#pricing`
 
 const POINTS = [
-  'Facebook and Instagram DMs and comments, plus TikTok comments, in one inbox',
+  'Comments, replies and mentions from all six networks, plus DMs from Facebook, Instagram and Bluesky',
+  'Reply, hide or delete from one place, without logging in to six apps',
   'AI replies drafted from answers you have approved',
   'Automatic translation, with abuse and spam flagged for you',
   'Unlimited team seats and a 30-day money-back guarantee',
@@ -21,7 +22,20 @@ const CHANNEL_DOT = {
   Facebook: '#1877F2',
   Instagram: '#E1306C',
   TikTok: '#010101',
+  LinkedIn: '#0A66C2',
+  X: '#52525B',
+  Bluesky: '#1185FE',
 }
+
+// What each network gives an app, kept short. Mirrors office.postd.uk.
+const NETWORKS = [
+  { name: 'Facebook', what: 'Messages and comments' },
+  { name: 'Instagram', what: 'DMs and comments' },
+  { name: 'TikTok', what: 'Comments' },
+  { name: 'LinkedIn', what: 'Company Page comments' },
+  { name: 'X', what: 'Replies and mentions' },
+  { name: 'Bluesky', what: 'DMs, replies and mentions' },
+]
 
 function ChannelChip({ channel, kind }) {
   return (
@@ -36,7 +50,7 @@ function ChannelChip({ channel, kind }) {
   )
 }
 
-/** A small, decorative inbox: one message with its drafted reply, two waiting. */
+/** A small, decorative inbox: one message with its drafted reply, three waiting. */
 function InboxPreview() {
   return (
     <div className="relative w-full max-w-md mx-auto lg:mx-0 lg:ml-auto" aria-hidden="true">
@@ -44,7 +58,7 @@ function InboxPreview() {
         <div className="flex items-center gap-2 px-5 py-3.5 border-b border-line">
           <Inbox className="w-4 h-4 text-navy-900" />
           <span className="font-display font-bold text-sm text-navy-900">Inbox</span>
-          <span className="ml-auto chip bg-sun-400 text-navy-900">3 waiting</span>
+          <span className="ml-auto chip bg-sun-400 text-navy-900">4 waiting</span>
         </div>
 
         <div className="p-5">
@@ -81,6 +95,10 @@ function InboxPreview() {
             <ChannelChip channel="TikTok" kind="comment" />
             <p className="mt-1 text-sm text-slate-500 truncate">How much was the one in this video?</p>
           </li>
+          <li className="px-5 py-3.5 mb-0">
+            <ChannelChip channel="LinkedIn" kind="comment" />
+            <p className="mt-1 text-sm text-slate-500 truncate">Are you taking on commercial work in Derby?</p>
+          </li>
         </ul>
       </div>
     </div>
@@ -99,7 +117,7 @@ const officeJsonLd = {
   operatingSystem: 'Web',
   inLanguage: 'en-GB',
   description:
-    'One inbox for Facebook and Instagram DMs and comments, plus TikTok comments, with AI replies drafted from answers the business has approved, automatic translation, abuse and spam flagging, and optional autopilot.',
+    'One inbox for six networks: Facebook and Instagram DMs and comments, TikTok comments, LinkedIn Company Page comments, X replies and mentions, and Bluesky DMs, replies and mentions, with AI replies drafted from answers the business has approved, automatic translation, abuse and spam flagging, and optional autopilot.',
   offers: {
     '@type': 'Offer',
     name: 'Sorting Office',
@@ -133,20 +151,41 @@ export default function OfficePromo() {
             <div className="min-w-0 text-center lg:text-left">
               <div className="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-3">
                 <Logo product="office" size="md" asLink={false} />
-                <span className="badge-sun">New from the postd team</span>
+                <span className="badge-sun">Now six networks</span>
               </div>
 
               <h2
                 id="postd-office-heading"
                 className="mt-6 h2-marketing text-balance"
               >
-                Now replying, not just posting
+                One inbox for six networks
               </h2>
 
               <p className="mt-5 lead max-w-xl mx-auto lg:mx-0 text-pretty">
                 Posts bring people back with questions. <strong className="text-navy-900 font-semibold">Postd Office</strong>{' '}
-                is our companion app for what comes back: every DM and comment from Facebook,
-                Instagram and TikTok in one place, with replies drafted for you.
+                is our companion app for what comes back. It started with Facebook, Instagram and
+                TikTok. Now LinkedIn, X and Bluesky are in too, so every comment, reply and DM lands in
+                one place, with a reply drafted for you.
+              </p>
+
+              <ul className="mt-6 grid grid-cols-2 sm:grid-cols-3 gap-2 text-left max-w-xl mx-auto lg:mx-0 pl-0">
+                {NETWORKS.map(({ name, what }) => (
+                  <li key={name} className="mb-0 rounded-xl bg-white border border-line px-3 py-2.5">
+                    <span className="flex items-center gap-1.5 font-display font-bold text-sm text-navy-900">
+                      <span
+                        className="w-2 h-2 rounded-full flex-shrink-0"
+                        style={{ backgroundColor: CHANNEL_DOT[name] }}
+                        aria-hidden="true"
+                      />
+                      {name}
+                    </span>
+                    <span className="block mt-0.5 text-xs text-slate-500 leading-snug">{what}</span>
+                  </li>
+                ))}
+              </ul>
+              <p className="mt-3 text-xs text-slate-500 max-w-xl mx-auto lg:mx-0 text-pretty">
+                TikTok does not give apps DMs for UK and EU business accounts, and X DMs are not included.
+                LinkedIn covers Company Pages, not personal profiles.
               </p>
 
               <ul className="mt-7 space-y-3 text-left max-w-xl mx-auto lg:mx-0 pl-0">

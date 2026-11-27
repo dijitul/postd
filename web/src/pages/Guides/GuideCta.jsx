@@ -40,7 +40,7 @@ function OfficeCta({ slug }) {
         Every DM and comment in one inbox
       </p>
       <p className="text-white/75 mb-6 text-pretty">
-        Postd Office brings Facebook and Instagram messages and comments, plus TikTok comments, into one list.
+        Postd Office brings comments, replies and DMs from Facebook, Instagram, TikTok, LinkedIn, X and Bluesky into one list.
         Each one arrives with a reply drafted from answers you have approved, translated if it needs to be.
       </p>
       <Ticks items={['From £49 a month + VAT', 'Unlimited team seats', '30-day money-back guarantee']} />
@@ -84,7 +84,7 @@ export default function GuideCta({ slug, product = 'postd' }) {
           <a href={officeHref(slug)} className="text-sun-400 font-semibold underline underline-offset-2">
             Postd Office
           </a>{' '}
-          puts Facebook, Instagram and TikTok messages in one inbox with replies ready to send.
+          puts comments and DMs from six networks, including Facebook, Instagram and TikTok, in one inbox with replies ready to send.
         </p>
       )}
     </Panel>

@@ -134,7 +134,7 @@ Two simple options:
 - **Set an away message** on Facebook and Instagram that says when you are back and what to do in an emergency. Our guide to [Christmas away messages for Facebook and Instagram](/guides/christmas-auto-reply-social-media) covers what to set and what to say.
 - **Agree a five-minute daily check** with one person, or decide you will not check at all and say so in the away message.
 
-Our sister product, Postd Office, handles that side for businesses with lots of messages: one inbox for Facebook, Instagram and TikTok, with AI-drafted replies you approve. For most small businesses, an honest away message is enough for Christmas.
+Our sister product, Postd Office, handles that side for businesses with lots of messages: one inbox for Facebook, Instagram, TikTok, LinkedIn, X and Bluesky, with AI-drafted replies you approve. For most small businesses, an honest away message is enough for Christmas.
 
 ## A pre-Christmas checklist
 

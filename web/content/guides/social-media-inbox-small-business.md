@@ -24,7 +24,7 @@ faq:
     a: "Postd Office is made by dijitul, the Mansfield agency that also makes postd.uk. It is a separate product with its own sign-up at office.postd.uk."
 ---
 
-A social media inbox puts the direct messages and comments from Facebook, Instagram and TikTok on one screen, so you answer everything from one place instead of opening three apps and hoping you did not miss one. For a small business it is mostly about two things: replying faster, and nothing slipping through. The free option is Meta Business Suite, which covers Facebook and Instagram but not TikTok. Paid inboxes add TikTok comments, team sharing, AI drafted replies and better spam handling.
+A social media inbox puts the direct messages and comments from Facebook, Instagram and TikTok on one screen, so you answer everything from one place instead of opening three apps and hoping you did not miss one. For a small business it is mostly about two things: replying faster, and nothing slipping through. The free option is Meta Business Suite, which covers Facebook and Instagram but not TikTok. Paid inboxes add TikTok comments, other networks such as LinkedIn, X and Bluesky, team sharing, AI drafted replies and better spam handling.
 
 This guide covers why messages go missing in the first place, every realistic option from the native apps to paid tools, how much time one inbox saves (with the sums shown), and what to look for before you pay for anything. We make one of these tools, Postd Office, so I will say where it fits and where something else is the better choice.
 
@@ -64,7 +64,7 @@ From free to paid, these are the realistic choices for a small UK business.
 | Meta Business Suite inbox | Facebook and Instagram messages and comments | Free | Most businesses that only use Meta platforms | No TikTok, basic automation, Meta's own interface changes often |
 | General social media management tools (Agorapulse, Sprout Social and similar) | Most networks, plus publishing and reports | Priced per user, roughly £60 to £150 a user a month at current rates | Marketing teams and agencies | Expensive per seat, more than a small business needs |
 | Chat automation tools (ManyChat and similar) | Instagram, Messenger and others | From about £22 a month at current rates | Comment-to-DM campaigns, lead capture flows | Built for funnels, not for answering everyday questions |
-| A social inbox built for small businesses (such as Postd Office) | Facebook and Instagram messages and comments, TikTok comments | £49 a month + VAT | Owners and small teams who want replies handled well | One brand per plan, no TikTok DMs |
+| A social inbox built for small businesses (such as Postd Office) | Six networks: Facebook and Instagram DMs and comments, TikTok and LinkedIn Page comments, X and Bluesky replies and mentions, Bluesky DMs | £49 a month + VAT | Owners and small teams who want replies handled well | One brand per plan, no TikTok or X DMs |
 
 Prices for the paid tools are covered with sources in the sections below.
 
@@ -90,7 +90,7 @@ For a business on Facebook and Instagram only, with one or two people answering,
 
 ### Option 3: general social media management tools
 
-Tools like Agorapulse and Sprout Social include a shared inbox alongside scheduling, reports and listening. They are well made and they cover more networks than anything else here. They are priced per user:
+Tools like Agorapulse and Sprout Social include a shared inbox alongside scheduling, reports and listening. They are well made and cover a lot of networks, plus extras such as reviews and reporting. They are priced per user:
 
 - Agorapulse lists Standard at $79 a user a month billed annually, or $99 billed monthly ([Agorapulse pricing](https://www.agorapulse.com/pricing/), checked November 2026). That is about £60 to £75 a user at current rates.
 - Sprout Social lists Essentials at $79 a seat a month billed annually and Standard at $199 a seat ([Sprout Social pricing](https://sproutsocial.com/pricing/), checked November 2026), about £60 and £150 at current rates.
@@ -103,7 +103,7 @@ ManyChat and tools like it are built to run automated conversations, typically "
 
 ### Option 5: a social inbox built for small businesses
 
-This is the gap we built Postd Office for, so read this part knowing that. It is one inbox for Facebook Page messages and comments, Instagram DMs and comments, and TikTok comments. It is covered in more detail further down.
+This is the gap we built Postd Office for, so read this part knowing that. It is one inbox for six networks: Facebook Page messages and comments, Instagram DMs and comments, TikTok comments, LinkedIn Company Page comments, X replies and mentions, and Bluesky DMs, replies and mentions. It is covered in more detail further down.
 
 ## How much time does one inbox save?
 
@@ -165,7 +165,8 @@ Postd Office is the social inbox we built at dijitul for small businesses. Hones
 
 **What it does**
 
-- One inbox for Facebook Page messages and comments, Instagram DMs and comments, and TikTok comments.
+- One inbox for six networks: Facebook Page messages and comments, Instagram DMs and comments, TikTok comments, LinkedIn Company Page comments, X replies and mentions, and Bluesky DMs, replies and mentions.
+- Reply to everything, hide or delete comments on Facebook, Instagram and TikTok, delete LinkedIn comments (LinkedIn's API has no hide), and hide replies under your own posts on X and Bluesky.
 - AI drafts every reply in your business's voice, using only answers you have approved. If it does not know, it leaves the message for a person rather than guessing.
 - Every reply is a draft until someone approves it. Autopilot is off by default, and you switch it on one approved answer at a time (for example, opening hours only).
 - Translates both ways: a message in Polish or Romanian is shown in English, and your reply goes back in their language with an English copy for you.
@@ -175,11 +176,12 @@ Postd Office is the social inbox we built at dijitul for small businesses. Hones
 **What it does not do**
 
 - TikTok DMs, for the reason above.
-- WhatsApp, LinkedIn, X or Google Business Profile messages.
+- X DMs, LinkedIn Page messages or personal LinkedIn profiles. LinkedIn commenters show as "LinkedIn member", because LinkedIn's API gives no name, and LinkedIn makes you reconnect every 60 days.
+- WhatsApp or Google Business Profile messages.
 - Reports and listening on the scale of Sprout Social or Agorapulse.
 - More than one brand per plan. An agency with ten clients would need ten plans, and one of the per-user tools may suit better.
 
-**Price:** Sorting Office (the inbox) is £49 a month + VAT. Head Office is £99 a month + VAT and adds the Publisher, for writing one post and sending tailored versions to Facebook, Instagram and TikTok. Annual billing gives two months free. There is no free trial, but there is a 30-day money-back guarantee you can claim yourself from the Billing page. Full details are on the [Postd Office pricing page](https://office.postd.uk/#pricing).
+**Price:** Sorting Office (the inbox) is £49 a month + VAT. Head Office is £99 a month + VAT and adds the Publisher, for writing one post and sending tailored versions to all six networks. Annual billing gives two months free. There is no free trial, but there is a 30-day money-back guarantee you can claim yourself from the Billing page. Full details are on the [Postd Office pricing page](https://office.postd.uk/#pricing).
 
 **Who should not buy it:** if you only use Facebook and Instagram, get a few messages a week and answer them yourself, Meta Business Suite is free and probably enough. Try that first.
 

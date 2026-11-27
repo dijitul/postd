@@ -128,15 +128,15 @@ Honestly, it depends where the work is.
 | | postd.uk | Postd Office |
 |---|---|---|
 | Job | Writes and publishes your posts | Handles messages and comments |
-| Platforms | Google Business Profile, Facebook, LinkedIn, X | Facebook and Instagram messages and comments, TikTok comments |
-| Instagram | Does not post to Instagram | Head Office plan publishes to Facebook, Instagram and TikTok |
+| Platforms | Google Business Profile, Facebook, LinkedIn, X | Facebook and Instagram messages and comments, TikTok comments, plus LinkedIn, X and Bluesky |
+| Instagram | Does not post to Instagram | Head Office plan publishes to Instagram and five other networks |
 | How it writes | From your website and real Google reviews | Drafts replies only from answers you have approved |
 | Price (+ VAT) | From £15 a month (£29 for all four platforms) | £49 (Sorting Office) or £99 (Head Office) a month |
 | Trial | 14 days free, no card | 30-day money-back guarantee |
 
 **postd** suits a restaurant whose problem is keeping Google and Facebook current: weekly posts from your menu pages, reviews and news, approved by you or published automatically. It uses your own photos first (from your website, Google profile or uploads). It does not post to Instagram or TikTok, and it does not reply to anything.
 
-**Postd Office** suits a restaurant drowning in DMs. It puts Facebook and Instagram messages and comments, and TikTok comments, into one inbox. It drafts each reply in your voice, only from answers you have approved (hours, booking link, parking), and leaves anything it does not know, such as an allergy question or a complaint, for a person. Every reply is a draft until someone approves it. It also flags abuse and spam and lets you hide comments in a tap. TikTok DMs are not supported, because TikTok offers no way for apps to read them. The Head Office plan adds a publisher for Facebook, Instagram and TikTok, which is the better route if Instagram is your main channel.
+**Postd Office** suits a restaurant drowning in DMs. It puts Facebook and Instagram messages and comments, and TikTok comments, into one inbox, along with LinkedIn Page comments (handy for private hire enquiries), X and Bluesky. It drafts each reply in your voice, only from answers you have approved (hours, booking link, parking), and leaves anything it does not know, such as an allergy question or a complaint, for a person. Every reply is a draft until someone approves it. It also flags abuse and spam and lets you hide comments in a tap. TikTok DMs are not supported, because TikTok does not let apps access DMs for UK and EU business accounts. The Head Office plan adds a publisher for all six networks, including Instagram and TikTok, which is the better route if Instagram is your main channel.
 
 **Neither** is the right answer if you are a small takeaway with five messages a week and a Facebook page that only needs tonight's special. Meta Business Suite, which is free, will do.
 

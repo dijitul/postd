@@ -11,9 +11,9 @@ product: both
 primaryKeyword: "postd vs postd office"
 faq:
   - q: "What is the difference between postd and Postd Office?"
-    a: "postd writes and publishes posts to Google Business Profile, Facebook Pages, LinkedIn Company Pages and X. Postd Office is an inbox for Facebook and Instagram messages and comments and TikTok comments, with AI-drafted replies, and on Head Office it also publishes to Facebook, Instagram and TikTok."
+    a: "postd writes and publishes posts to Google Business Profile, Facebook Pages, LinkedIn Company Pages and X. Postd Office is an inbox for comments and DMs across six networks (Facebook, Instagram, TikTok, LinkedIn, X and Bluesky), with AI-drafted replies, and on Head Office it also publishes to all six."
   - q: "Do I need both?"
-    a: "Only if you want posts on Google or LinkedIn and also get a steady flow of DMs and comments on Facebook, Instagram or TikTok. Many trades only need postd; many salons and restaurants need Postd Office first."
+    a: "Only if you want posts on Google or LinkedIn and also get a steady flow of DMs and comments on Facebook, Instagram, TikTok or your other networks. Many trades only need postd; many salons and restaurants need Postd Office first."
   - q: "Is one account enough for both?"
     a: "No. They are separate sign-ups: postd at postd.uk and Postd Office at office.postd.uk, each with its own plan and billing."
   - q: "Does either one reply to Google reviews?"
@@ -24,7 +24,7 @@ faq:
     a: "Postd Office, on the Head Office plan. postd does not post to Instagram or TikTok."
 ---
 
-postd is for putting posts out: it writes them from your website and Google reviews and publishes them to Google Business Profile, Facebook Pages, LinkedIn Company Pages and X, from £15 a month. Postd Office is for what comes back: one inbox for Facebook and Instagram messages and comments and TikTok comments, with AI-drafted replies you approve, from £49 a month. If customers find you on Google, start with postd. If they message you on Instagram and Facebook, start with Postd Office. Some businesses need both.
+postd is for putting posts out: it writes them from your website and Google reviews and publishes them to Google Business Profile, Facebook Pages, LinkedIn Company Pages and X, from £15 a month. Postd Office is for what comes back: one inbox for comments and DMs from Facebook, Instagram, TikTok, LinkedIn, X and Bluesky, with AI-drafted replies you approve, from £49 a month. If customers find you on Google, start with postd. If they message you on Instagram and Facebook, start with Postd Office. Some businesses need both.
 
 We make both, so this is not a neutral comparison with a rival. It is an honest guide to which of our own products fits you, including where neither does.
 
@@ -33,9 +33,9 @@ We make both, so this is not a neutral comparison with a rival. It is an honest 
 | | postd | Postd Office |
 |---|---|---|
 | The job | Puts posts out | Deals with what comes back |
-| Where it works | Google Business Profile, Facebook Pages, LinkedIn Company Pages, X | Facebook Page messages and comments, Instagram DMs and comments, TikTok comments |
+| Where it works | Google Business Profile, Facebook Pages, LinkedIn Company Pages, X | Facebook and Instagram DMs and comments, TikTok comments, LinkedIn Company Page comments, X replies and mentions, Bluesky DMs, replies and mentions |
 | Writes for you | Posts, from your website pages and real Google reviews | Reply drafts, only from answers you have approved; on Head Office, captions for each network |
-| Publishes to | Google, Facebook, LinkedIn, X | Facebook, Instagram, TikTok (Head Office plan only) |
+| Publishes to | Google, Facebook, LinkedIn, X | Facebook, Instagram, TikTok, LinkedIn, X, Bluesky (Head Office plan only) |
 | Control | Approval queue or autopilot, edit any post | Every reply is a draft until approved; autopilot off by default, switched on one answer at a time |
 | Team | Plan-based | Unlimited seats, owner and agent roles, activity log |
 | Price | £15, £29 or £59 a month + VAT | £49 or £99 a month + VAT |
@@ -62,20 +62,20 @@ Annual billing gives two months free (£150, £290 or £590 a year). Monthly pla
 
 ## What is Postd Office?
 
-Postd Office puts your Facebook Page messages and comments, Instagram DMs and comments, and TikTok comments in one inbox. TikTok DMs are not included, because TikTok offers no API for them.
+Postd Office puts your Facebook Page messages and comments, Instagram DMs and comments, TikTok comments, LinkedIn Company Page comments, X replies and mentions, and Bluesky DMs, replies and mentions in one inbox. TikTok DMs are not included, because TikTok does not let apps access DMs for UK and EU business accounts, and neither are X DMs or LinkedIn Page messages. LinkedIn means Company Pages, not personal profiles.
 
 Its AI drafts every reply in your business's voice, but **only from answers you have approved**. If it does not know the answer, it leaves the message for a person. Nothing goes out until someone approves it, unless you switch on autopilot for a specific answer you trust, such as "Are you open on Sundays?".
 
 It also translates both ways (the message appears in English, your reply goes back in the customer's language with an English copy), flags abuse, spam, scams and threats, hides comments in a tap, and pushes urgent messages to the top and emails the team. Everyone can have a seat, and nobody needs the Facebook password.
 
-**It does not** publish to Google Business Profile, LinkedIn or X, does not have a LinkedIn or X inbox, and does not handle Google reviews.
+**It does not** publish to Google Business Profile, and does not handle Google reviews.
 
 ### Postd Office plans
 
 | Plan | Price + VAT | What you get |
 |---|---|---|
 | Sorting Office | £49 a month | The inbox, unlimited seats |
-| Head Office | £99 a month | The inbox, plus the Publisher: write once, captions, hashtags and mentions tailored per network, staggered posting, schedule up to 30 days ahead, for Facebook, Instagram and TikTok |
+| Head Office | £99 a month | The inbox, plus the Publisher: write once, captions, hashtags and mentions tailored per network, staggered posting, schedule up to 30 days ahead, for Facebook, Instagram, TikTok, LinkedIn, X and Bluesky |
 
 Annual billing gives two months free (£490 or £990 a year). One brand per plan, with a fair-use limit on AI-handled messages. Hosted in the UK and EU, AI processing by Anthropic, messages kept for 12 months. Under GDPR, your business is the controller and we are the processor.
 
@@ -109,17 +109,17 @@ For trade-specific ideas, see our guides for [plumbers](/guides/social-media-for
 
 ## Can you use both together?
 
-Yes. They do different jobs, so they do not overlap much. The one place they meet is **Facebook publishing**: postd posts to Facebook Pages, and Postd Office's Head Office publishes to Facebook too. If you use both, decide which one owns your Facebook posts so customers do not see two posts on the same day.
+Yes. They do different jobs, so they do not overlap much. The place they meet is **publishing to Facebook, LinkedIn and X**: postd posts there, and Postd Office's Head Office can too. If you use both, decide which one owns each of those so customers do not see two posts on the same day. The difference is that postd writes the posts for you from your website and reviews, while the Publisher sends out a post you have written.
 
 A sensible split for a business using both:
 
 | Job | Product |
 |---|---|
 | Google Business Profile posts | postd |
-| LinkedIn and X posts | postd |
+| LinkedIn and X posts | postd (or Head Office, not both) |
 | Facebook Page posts | One of them, not both |
-| Instagram and TikTok posts | Postd Office Head Office |
-| Facebook and Instagram DMs and comments, TikTok comments | Postd Office |
+| Instagram, TikTok and Bluesky posts | Postd Office Head Office |
+| DMs and comments on Facebook, Instagram, TikTok, LinkedIn, X and Bluesky | Postd Office |
 
 They are separate sign-ups with separate billing, so you can start with one and add the other later.
 
@@ -151,7 +151,7 @@ Being clear about this saves you finding out the hard way. Neither postd nor Pos
 
 - **replies to Google reviews.** You still do that in your Business Profile.
 - **handles WhatsApp, email, phone calls or website chat.**
-- **shows LinkedIn or X messages, or TikTok DMs.**
+- **shows LinkedIn Page messages, X DMs or TikTok DMs.** Postd Office does cover LinkedIn Page comments, X replies and mentions, and TikTok comments.
 - **runs or manages paid ads.**
 - **tracks your Google Maps rankings** or does local SEO audits. Tools like Localo and Semrush Local do; see [Localo alternatives](/guides/localo-alternative) and [Semrush Local alternatives](/guides/semrush-local-alternative).
 - **offers social listening or agency-style reporting.** If you need those, a tool like Sprout Social or Agorapulse is a better fit; see [Sprout Social alternatives](/guides/sprout-social-alternative) and [Agorapulse alternatives](/guides/agorapulse-alternative).

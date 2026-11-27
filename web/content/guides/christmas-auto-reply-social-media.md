@@ -104,7 +104,7 @@ Change the dates to yours. If you are open some days in the gap, say which, rath
 
 ## What about TikTok and Google?
 
-**TikTok.** Postd Office does not handle TikTok direct messages (TikTok offers no API for them), and comments are public, so there is no away message as such. A pinned comment or a short "we are closed until 29 December" video does the job.
+**TikTok.** Postd Office does not handle TikTok direct messages (TikTok does not let apps access DMs for UK and EU business accounts), and comments are public, so there is no away message as such. A pinned comment or a short "we are closed until 29 December" video does the job.
 
 **Google Business Profile.** Customers who search for you on Google see your opening hours, not your Facebook away message. Set special hours for every day you are closed or on different hours. We cover this in [how to add Christmas opening hours to Google Business Profile](/guides/google-business-profile-christmas-hours).
 
@@ -125,7 +125,7 @@ Postd Office connects through Meta's API, so the same windows apply to it.
 
 We make Postd Office, so this is our own product. Two things are useful at Christmas. First, you can write an approved answer for "are you open on 28 December?" and switch it to autopilot, so that one question gets a correct reply at any hour while every other message waits as a draft. Second, messages that look urgent jump the queue and email the team, so whoever is checking once a day sees the burst pipe before the gift voucher question.
 
-It covers Facebook Page messages and comments, Instagram DMs and comments, and TikTok comments. Meta's free away message is enough if all you need is "we are closed, back on the 29th". For a closure of a day or two with nobody checking, start there.
+It covers six networks: Facebook Page messages and comments, Instagram DMs and comments, TikTok comments, LinkedIn Company Page comments, X replies and mentions, and Bluesky DMs, replies and mentions. Meta's free away message is enough if all you need is "we are closed, back on the 29th". For a closure of a day or two with nobody checking, start there.
 
 If AI replies over the break worry you, [should AI reply to your customers' messages](/guides/ai-replies-customer-messages) sets out where it helps and where it does not.
 

@@ -113,7 +113,7 @@ We make Postd Office, so this is our own product. It was built around the rules 
 - AI drafts every reply in your business's voice, but only from answers you have approved. If it does not know, it leaves the message for a person rather than guessing.
 - Every reply is a draft until a person approves it. Autopilot is off by default and you switch it on one approved answer at a time.
 - Abuse, spam, scams and threats are flagged, and urgent messages jump the queue and email the team.
-- It covers Facebook Page messages and comments, Instagram DMs and comments, and TikTok comments. Not TikTok DMs, because TikTok has no API for them.
+- It covers six networks: Facebook Page messages and comments, Instagram DMs and comments, TikTok comments, LinkedIn Company Page comments, X replies and mentions, and Bluesky DMs, replies and mentions. Not TikTok DMs, because TikTok does not let apps access DMs for UK and EU business accounts, and not X DMs.
 - Messages are hosted in the UK and EU, AI processing is by Anthropic, and messages are kept for 12 months. You are the controller, we are the processor.
 
 What it is not: a sales funnel builder or a chatbot that books appointments into your diary. If you want automated flows and lead capture, a tool like ManyChat is a better fit (we compare them in [ManyChat alternatives](/guides/manychat-alternative)). If you only need Meta's apps and want something free to start, try Meta's own tools first.

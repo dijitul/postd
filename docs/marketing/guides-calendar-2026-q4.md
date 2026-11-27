@@ -21,6 +21,7 @@ Pillars: `gbp` Google Business Profile posts, `automation` Automated social medi
 | 2026-11-25 | localo-alternative | postd | tools | comparison | Localo alternatives: postd vs Localo for Google Business Profile posting | localo alternative |
 | 2026-11-26 | social-media-for-plumbers | postd | local | trade | Social media for plumbers and heating engineers: what to post each month | social media for plumbers |
 | 2026-11-27 | instagram-dm-auto-reply | office | inbox | cluster | How to auto-reply to Instagram DMs without sounding like a robot | instagram dm auto reply |
+| 2026-11-27 | one-inbox-six-social-networks | office | inbox | cluster | One inbox for Facebook, Instagram, TikTok, LinkedIn, X and Bluesky (added 27 Nov 2026: Postd Office grew from three networks to six) | manage all social media messages in one place |
 | 2026-11-28 | christmas-social-media-post-ideas | postd | local | cluster | Christmas social media post ideas for UK local businesses | christmas social media post ideas small business |
 | 2026-11-29 | google-business-profile-post-templates | postd | gbp | template | Google Business Profile post templates: 25 copy-and-paste examples | google business profile post examples |
 | 2026-11-30 | meta-business-suite-vs-postd | postd | tools | comparison | Meta Business Suite scheduler: is the free option enough? | meta business suite scheduler |

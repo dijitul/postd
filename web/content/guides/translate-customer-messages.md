@@ -105,7 +105,7 @@ Second, it is quicker for both of you. A worked example: say a cleaning company 
 
 We make Postd Office, so this is our own product. It translates automatically both ways: an incoming message in Polish, Urdu, Romanian or any other language is shown to you in English, and your reply is sent in the customer's language, with an English copy kept so you and your team can see exactly what was said. Replies are drafted from answers you have approved, and every reply is a draft until a person approves it, which matters most for exactly the messages above: allergies, treatments, prices and dates.
 
-It covers Facebook Page messages and comments, Instagram DMs and comments, and TikTok comments (not TikTok DMs, which TikTok offers no API for). If you get one or two messages a month in another language, the built-in Instagram and Facebook tools are enough and cost nothing. Restaurants and takeaways that see a lot of this may also find [social media for restaurants and takeaways](/guides/social-media-for-restaurants) useful.
+It covers six networks: Facebook Page messages and comments, Instagram DMs and comments, TikTok comments, LinkedIn Company Page comments, X replies and mentions, and Bluesky DMs, replies and mentions (not TikTok DMs, because TikTok does not let apps access DMs for UK and EU business accounts). If you get one or two messages a month in another language, the built-in Instagram and Facebook tools are enough and cost nothing. Restaurants and takeaways that see a lot of this may also find [social media for restaurants and takeaways](/guides/social-media-for-restaurants) useful.
 
 ## Where to start
 

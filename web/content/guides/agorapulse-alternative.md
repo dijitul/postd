@@ -15,14 +15,14 @@ faq:
   - q: "Does Agorapulse include an inbox on its cheapest plan?"
     a: "Yes. Agorapulse's pricing page says the social inbox, covering comments, DMs and reviews, is on every paid plan, including Standard. Assigning items to team members starts on Professional."
   - q: "Can Agorapulse show TikTok DMs?"
-    a: "No. Agorapulse's help centre says TikTok messages cannot be synced because of TikTok's API limits, so it covers TikTok comments only. Postd Office has the same limitation for the same reason."
+    a: "No. Agorapulse's help centre says TikTok messages cannot be synced because of TikTok's API limits, so it covers TikTok comments only. Postd Office has the same limitation, because TikTok does not let apps access DMs for UK and EU business accounts."
   - q: "Is Postd Office cheaper than Agorapulse?"
-    a: "For a team of more than one, usually yes. Postd Office is £49 a month plus VAT with unlimited seats, while Agorapulse charges for each user. Agorapulse covers more networks, including LinkedIn, X and Google reviews."
+    a: "For a team of more than one, usually yes. Postd Office is £49 a month plus VAT with unlimited seats, while Agorapulse charges for each user. Both now cover Facebook, Instagram, TikTok, LinkedIn and X; Agorapulse also handles Google reviews, which Postd Office does not."
   - q: "Does Postd Office publish to Google Business Profile?"
-    a: "No. Postd Office's Head Office plan publishes to Facebook, Instagram and TikTok. For Google Business Profile, LinkedIn and X posts, our other product postd does that, from £15 a month plus VAT."
+    a: "No. Postd Office's Head Office plan publishes to Facebook, Instagram, TikTok, LinkedIn, X and Bluesky, but not Google. For Google Business Profile posts, our other product postd does that, from £15 a month plus VAT."
 ---
 
-The best Agorapulse alternative for a small business depends on how many people answer your messages. Agorapulse charges per user, so every member of staff on the inbox adds £59 to £149 a month. Postd Office is a flat £49 a month plus VAT with unlimited seats, for Facebook and Instagram messages and comments and TikTok comments, with AI-drafted replies you approve. Meta Business Suite is free for Facebook and Instagram. Agorapulse remains the better choice if you need LinkedIn, X or Google reviews in the same inbox.
+The best Agorapulse alternative for a small business depends on how many people answer your messages. Agorapulse charges per user, so every member of staff on the inbox adds £59 to £149 a month. Postd Office is a flat £49 a month plus VAT with unlimited seats, for comments and replies on Facebook, Instagram, TikTok, LinkedIn, X and Bluesky and DMs on Facebook, Instagram and Bluesky, with AI-drafted replies you approve. Meta Business Suite is free for Facebook and Instagram. Agorapulse remains the better choice if you need Google reviews, reporting or several brands in the same inbox.
 
 A disclosure: we make Postd Office, and its sister product postd. I have tried to be fair to Agorapulse, which is a good product with a well-made inbox.
 
@@ -64,7 +64,7 @@ On TikTok, Agorapulse's [help centre](https://support.agorapulse.com/en/articles
 
 ### Postd Office
 
-Postd Office is our inbox, at office.postd.uk. It brings **Facebook Page messages and comments, Instagram DMs and comments, and TikTok comments** into one place. Like Agorapulse, it cannot show TikTok DMs, because TikTok offers no API for them.
+Postd Office is our inbox, at office.postd.uk. It brings **Facebook Page messages and comments, Instagram DMs and comments, TikTok comments, LinkedIn Company Page comments, X replies and mentions, and Bluesky DMs, replies and mentions** into one place. Like Agorapulse, it cannot show TikTok DMs, because TikTok does not let apps access DMs for UK and EU business accounts. On LinkedIn it covers Company Pages only, and LinkedIn's API allows replies and deletes but no hiding; it has no X DMs.
 
 Where it is different:
 
@@ -74,9 +74,9 @@ Where it is different:
 - **Safety built in.** It flags abuse, spam, scams and threats, hides comments in a tap, and moves urgent items to the top of the queue and emails the team.
 - **UK-run.** Built by dijitul, hosted in the UK and EU, messages kept for 12 months. The business is the data controller, we are the processor.
 
-Head Office, at £99 a month plus VAT, adds a publisher for Facebook, Instagram and TikTok: write once, with captions, hashtags and mentions tailored for each network, staggered posting and scheduling up to 30 days ahead.
+Head Office, at £99 a month plus VAT, adds a publisher for all six networks: write once, with captions, hashtags and mentions tailored for each network, staggered posting and scheduling up to 30 days ahead.
 
-What it does not do: there is no LinkedIn or X inbox, no Google reviews, no reporting or listening to rival Agorapulse's, and it covers one brand per plan, with a fair-use limit on AI-handled messages. There is no free trial; instead you get a 30-day money-back guarantee, refunded yourself from the Billing page.
+What it does not do: no Google reviews, no X DMs, no LinkedIn Page messages, no reporting or listening to rival Agorapulse's, and it covers one brand per plan, with a fair-use limit on AI-handled messages. There is no free trial; instead you get a 30-day money-back guarantee, refunded yourself from the Billing page.
 
 For publishing to **Google Business Profile, LinkedIn and X**, our other product, postd, writes posts from your website and reviews and publishes them, from £15 a month plus VAT. It does not reply to messages.
 
@@ -97,7 +97,7 @@ A bigger, pricier tool with a strong inbox and reporting, also priced per seat, 
 | Facebook and Instagram DMs and comments | Yes | Yes | Yes |
 | TikTok comments | Yes | Yes, plus ad comments | Yes |
 | TikTok DMs | No (API limit) | No (API limit) | No (API limit) |
-| LinkedIn, X | Yes | Yes | No |
+| LinkedIn, X | Yes | Yes | Yes: LinkedIn Company Page comments, X replies and mentions |
 | Google reviews | Yes | Yes | No |
 | Assign to a team member | No | Yes | Owner and agent roles, shared queue |
 | AI-written reply drafts | No (Custom plan only) | No (Custom plan only) | Yes, from your approved answers |
@@ -108,7 +108,7 @@ A bigger, pricier tool with a strong inbox and reporting, also priced per seat, 
 
 ## When is Agorapulse the better choice?
 
-- You need **LinkedIn, X or Google reviews** in the same inbox as Facebook and Instagram.
+- You need **Google reviews** in the same inbox as your social networks.
 - You run **several brands or clients**. Agorapulse's 10 profiles per plan suit an agency; Postd Office is one brand per plan.
 - You want **reports and listening** alongside the inbox.
 - Only **one person** answers messages, so per-user pricing does not hurt.
@@ -119,6 +119,7 @@ A bigger, pricier tool with a strong inbox and reporting, also priced per seat, 
 - Most enquiries arrive as **Facebook and Instagram DMs**, and the same questions come up again and again: prices, availability, parking, opening hours.
 - You want **replies drafted for you**, but never sent without someone approving them.
 - You get messages in **other languages** and want to reply in them.
+- Your customers are spread across **TikTok, LinkedIn, X or Bluesky** as well as Facebook and Instagram, and you want all of it in one flat-price inbox.
 
 ## What does it cost a small team? A worked example
 
@@ -141,7 +142,7 @@ For the bigger picture on what slow replies cost, see [how fast to reply to Face
 
 1. Count the people who answer messages, and the networks the messages come from.
 2. If LinkedIn, X or Google reviews are a big part of it, trial Agorapulse.
-3. If it is Facebook, Instagram and TikTok, and more than one person answers, compare a flat-price inbox.
+3. If it is Facebook, Instagram, TikTok, LinkedIn, X or Bluesky, and more than one person answers, compare a flat-price inbox.
 4. Write down your ten most common questions and their answers. Whatever tool you pick, that list is what makes fast replies possible.
 
 [See Postd Office plans and how the inbox works](https://office.postd.uk/?utm_source=postd.uk&utm_medium=guide&utm_campaign=agorapulse-alternative).
