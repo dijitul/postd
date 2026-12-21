@@ -166,8 +166,10 @@ export default function PrivacyPage() {
               <p className="mt-3">Your core account data, social media access tokens, and posted content data are stored on servers located within the United Kingdom and/or the European Union.</p>
             </section>
 
-            <section>
+            <section id="deletion">
               <h2 className="font-display font-bold text-xl text-navy-900 mb-3">9. Data Retention</h2>
+              <h3 className="font-semibold text-navy-900 mb-2">Deleting your data</h3>
+              <p className="mb-4">You can disconnect Facebook, or any other platform, at any time from the Platforms page in postd, and we stop using its access token straight away. Removing postd from Business Integrations in your Facebook settings also stops us receiving any further data from your Facebook account. To close your postd account and delete everything we hold about you, including the Facebook Pages you connected and the posts we published to them, email <a href="mailto:hello@postd.uk" className="text-cobalt-600 underline underline-offset-2 hover:text-cobalt-700">hello@postd.uk</a> from the address you signed up with and we will confirm once it is done, within 30 days.</p>
               <div className="mt-2 overflow-x-auto">
                 <table className="w-full text-sm border-collapse">
                   <thead>
