@@ -107,6 +107,27 @@ class SocialConnection extends Model
     // Helpers
 
     /**
+     * Disconnect: erase every stored token, then soft delete the row.
+     *
+     * The row itself is kept (soft deleted) so posts that reference it keep
+     * their history and a later reconnect restores the same record. The tokens
+     * are not kept: the privacy policy promises they are deleted on
+     * disconnection, and a soft delete alone left them sitting in the table.
+     */
+    public function disconnect(): void
+    {
+        $this->forceFill([
+            'access_token' => null,
+            'refresh_token' => null,
+            'raw_token_data' => null,
+            'expires_at' => null,
+            'is_active' => false,
+        ])->save();
+
+        $this->delete();
+    }
+
+    /**
      * Does this connection actually need the user to reconnect?
      *
      * An expired access token is not a broken connection — OAuth access tokens are

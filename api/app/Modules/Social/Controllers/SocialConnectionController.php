@@ -400,7 +400,7 @@ class SocialConnectionController extends Controller
 
         $this->authoriseConnection($request, $connection);
 
-        $connection->delete();
+        $connection->disconnect();
 
         return response()->json([
             'message' => ucfirst($connection->platform).' disconnected successfully.',
