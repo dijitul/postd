@@ -66,9 +66,11 @@ export default defineConfig(({ isSsrBuild }) => ({
               theme_color: '#2340F5',
               background_color: '#FFFFFF',
               display: 'standalone',
-              orientation: 'portrait',
+              // Same id as before start_url moved, so existing installs stay
+              // the same app. No orientation lock: tablets turn sideways.
+              id: '/',
               scope: '/',
-              start_url: '/',
+              start_url: '/dashboard',
               icons: [
                 {
                   src: '/app-icons/icon-192.png',
@@ -89,6 +91,8 @@ export default defineConfig(({ isSsrBuild }) => ({
               ]
             },
             workbox: {
+              // Push and notification-click handlers live in public/push-sw.js.
+              importScripts: ['/push-sw.js'],
               // Prerendered pages (home, guides, legal) are deliberately NOT
               // precached: they change daily as guides publish and must come
               // from the network. Only the app shell is precached.

@@ -119,4 +119,14 @@ return [
         'cost_usd' => (float) env('OPENAI_IMAGE_COST_USD', 0.015),
     ],
 
+
+    // Web push (Modules/Notifications/Push). Keys are base64url, as printed by
+    // `npx web-push generate-vapid-keys`. Blank = push switched off. Never
+    // change them once devices have subscribed.
+    'webpush' => [
+        'public_key' => env('WEB_PUSH_PUBLIC_KEY'),
+        'private_key' => env('WEB_PUSH_PRIVATE_KEY'),
+        'subject' => env('WEB_PUSH_SUBJECT', 'mailto:hello@postd.uk'),
+    ],
+
 ];

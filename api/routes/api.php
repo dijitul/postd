@@ -155,6 +155,16 @@ Route::middleware('auth:sanctum')->group(function () {
         Route::put('/', [\App\Modules\Onboarding\Controllers\OnboardingController::class, 'updateSettings'])->name('settings.update');
     });
 
+    // ── Push notifications for this device ─────────────────────────────────
+    Route::prefix('push')->group(function () {
+        Route::get('/', [\App\Modules\Notifications\Controllers\PushController::class, 'show'])->name('push.show');
+        Route::post('/', [\App\Modules\Notifications\Controllers\PushController::class, 'store'])->name('push.store');
+        Route::put('/', [\App\Modules\Notifications\Controllers\PushController::class, 'update'])->name('push.update');
+        Route::delete('/', [\App\Modules\Notifications\Controllers\PushController::class, 'destroy'])->name('push.destroy');
+        Route::post('/test', [\App\Modules\Notifications\Controllers\PushController::class, 'test'])
+            ->middleware('throttle:5,10')->name('push.test');
+    });
+
     // ── Admin (Dijitul team only) ──────────────────────────────────────────
     Route::prefix('admin')->middleware('admin')->group(function () {
         Route::get('/overview', [AdminController::class, 'overview'])->name('admin.overview');

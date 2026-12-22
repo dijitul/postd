@@ -128,6 +128,7 @@ class StripeWebhookController extends WebhookController
 
         if ($user) {
             Log::warning("StripeWebhookController: Payment failed for user {$user->id}");
+            \App\Modules\Notifications\Push\Pushes::paymentFailed($user);
             // Notify user of failed payment
             try {
                 $user->notify(new \App\Modules\Notifications\PaymentFailedNotification($user));

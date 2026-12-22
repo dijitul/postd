@@ -49,7 +49,7 @@ RewriteRule ^ - [R=404,L]
     </FilesMatch>
 
     # A stale service worker would keep serving old pages after a deploy.
-    <FilesMatch "^(sw\.js|registerSW\.js|manifest\.webmanifest)$">
+    <FilesMatch "^(sw\.js|push-sw\.js|registerSW\.js|manifest\.webmanifest)$">
         Header set Cache-Control "no-cache"
     </FilesMatch>
 

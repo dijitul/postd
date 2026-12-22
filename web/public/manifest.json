@@ -1,15 +1,19 @@
 {
+  "id": "/",
   "name": "postd.uk",
   "short_name": "postd",
   "description": "Post every week without thinking about it. Automated social media for UK small businesses.",
   "theme_color": "#2340F5",
   "background_color": "#FFFFFF",
   "display": "standalone",
-  "orientation": "portrait",
   "scope": "/",
-  "start_url": "/",
+  "start_url": "/dashboard",
   "lang": "en-GB",
-  "categories": ["business", "productivity", "social"],
+  "categories": [
+    "business",
+    "productivity",
+    "social"
+  ],
   "icons": [
     {
       "src": "/app-icons/icon-72.png",
@@ -63,15 +67,25 @@
       "name": "Post Inbox",
       "short_name": "Inbox",
       "description": "Review and approve posts",
-      "url": "/posts/inbox",
-      "icons": [{ "src": "/app-icons/icon-96.png", "sizes": "96x96" }]
+      "url": "/posts",
+      "icons": [
+        {
+          "src": "/app-icons/icon-96.png",
+          "sizes": "96x96"
+        }
+      ]
     },
     {
       "name": "Dashboard",
       "short_name": "Dashboard",
       "description": "View your posting activity",
       "url": "/dashboard",
-      "icons": [{ "src": "/app-icons/icon-96.png", "sizes": "96x96" }]
+      "icons": [
+        {
+          "src": "/app-icons/icon-96.png",
+          "sizes": "96x96"
+        }
+      ]
     }
   ],
   "related_applications": [],

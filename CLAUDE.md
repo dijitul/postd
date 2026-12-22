@@ -105,6 +105,8 @@ DispatchScheduledPostsJob       runs every minute via cron, dispatches due posts
 GoogleAuthController            handles Google sign-in OAuth callback
 PlanCatalogue                   read-only view of config/plans.php: plans, prices, Stripe price lookup
 EntitlementService              decides what an account may do (platforms, cadence, images, locations)
+WebPush                         sends Web Push with plain OpenSSL (RFC 8291 encryption, VAPID), no composer package
+Pushes                          every push postd sends, worded in one place; queued via SendWebPushJob
 Entitlements                    pure value object behind EntitlementService, unit tested with no DB
 ```
 
@@ -230,6 +232,12 @@ STRIPE_PLAN_AGENCY_ANNUAL=
 STRIPE_PRICE_EXTRA_LOCATION=    # Agency add-on, £15/month per location beyond 3
 STRIPE_PLAN_PRO=                # legacy £69, existing subscribers only
 STRIPE_TAX_RATE_VAT=            # 20% UK VAT, exclusive. Added to every new subscription
+
+# Web push (Settings > Push notifications on this device). base64url keys from
+# `npx web-push generate-vapid-keys`. Blank = push off. Never change once devices subscribe.
+WEB_PUSH_PUBLIC_KEY=
+WEB_PUSH_PRIVATE_KEY=
+WEB_PUSH_SUBJECT=mailto:hello@postd.uk
 
 # Google Places (website scraping — leave blank if not set up, see Known Issues)
 GOOGLE_PLACES_API_KEY=
@@ -403,6 +411,14 @@ Google Cloud Console → APIs & Services → OAuth consent screen → Test users
 **GBP location picker not showing?** The cache (`gbp_locations_{userId}`) is set during Google OAuth callback. If the GBP API 429s during the callback, the cache is empty and the text fallback shows instead. The `GET /api/onboarding/gbp-locations` endpoint also tries to populate from the cached token as a second attempt.
 
 ---
+
+## Install prompt and push notifications
+
+- The app is a PWA (vite-plugin-pwa). `InstallPrompt.jsx` in `AppLayout` offers to install it on phones and tablets: a real Install button where the browser fires `beforeinstallprompt`, Share > Add to Home Screen instructions on iPhone and iPad (the only way iOS allows push). "Not now" snoozes it for 30 days.
+- Push handlers are in `web/public/push-sw.js`, pulled into the generated worker by `workbox.importScripts`. Push only works in production builds, where the worker exists.
+- Each device has its own level (`push_subscriptions.level`), set in Settings: `all` (posts published, new posts scheduled), `approvals` (posts waiting for approval) or `problems` (failed post, reconnect needed, failed payment). A level gets its tier and everything above it (`PushLevels`, tested in `PushLevelsTest`). Pushes ignore the email notification switches.
+- Triggers: `PostDispatchService` (published, terminal failure), `GeneratePostsJob` (new posts), `RefreshSocialTokensCommand` (reconnect), Stripe `invoice.payment_failed`. Dead subscriptions (404/410) are deleted on send; the app re-sends its subscription on every load in case the browser rotated it.
+- Windows PHP needs `OPENSSL_CONF` pointing at `extras/ssl/openssl.cnf` for EC key generation; the server does not.
 
 ## Content Generation
 

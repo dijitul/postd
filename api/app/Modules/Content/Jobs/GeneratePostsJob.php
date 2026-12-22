@@ -62,6 +62,8 @@ class GeneratePostsJob implements ShouldQueue
         Log::info("GeneratePostsJob: Generated ".count($posts)." posts for business {$this->business->id}");
 
         $this->business->update(['last_generated_at' => now()]);
+
+        \App\Modules\Notifications\Push\Pushes::postsGenerated($this->business, $posts);
     }
 
     /**

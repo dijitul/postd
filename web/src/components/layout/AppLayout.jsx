@@ -7,6 +7,8 @@ import {
 import { clsx } from 'clsx'
 import Logo from '../ui/Logo.jsx'
 import LocationSwitcher from './LocationSwitcher.jsx'
+import InstallPrompt from '../ui/InstallPrompt.jsx'
+import { resyncSubscription } from '../../lib/push.js'
 import useAuthStore from '../../stores/authStore.js'
 import { postsApi, POSTS_CHANGED_EVENT } from '../../lib/api.js'
 
@@ -97,6 +99,9 @@ export function AppLayout({ children }) {
     await logout()
     navigate('/login')
   }
+
+  // Keep this device's push subscription current (browsers rotate them).
+  useEffect(() => { resyncSubscription() }, [])
 
   const businessName = user?.business?.name ?? user?.name ?? 'Your Business'
 
@@ -238,6 +243,8 @@ export function AppLayout({ children }) {
         <main className="flex-1 p-4 sm:p-6 lg:p-8 pb-24 lg:pb-8">
           {children}
         </main>
+
+        <InstallPrompt />
 
         {/* ── Bottom nav — mobile only ── */}
         <nav className="fixed bottom-0 left-0 right-0 bg-white border-t border-line lg:hidden z-20 pb-safe">

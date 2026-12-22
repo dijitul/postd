@@ -90,6 +90,8 @@ class PostDispatchService
 
             $connection->markSuccessfulUse();
 
+            \App\Modules\Notifications\Push\Pushes::postPublished($post);
+
             Log::info("PostDispatchService: Successfully posted to {$post->platform}", [
                 'post_id' => $post->id,
                 'platform_post_id' => $result['platform_post_id'] ?? null,
@@ -124,6 +126,7 @@ class PostDispatchService
             // Send notification if this is a terminal failure
             if (! $post->canRetry()) {
                 $this->notifyPostFailed($post);
+                \App\Modules\Notifications\Push\Pushes::postFailed($post);
             }
 
             return false;

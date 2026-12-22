@@ -56,6 +56,7 @@ class RefreshSocialTokensCommand extends Command
 
             if (! $connection->refresh_token && ! $extendsWithoutRefreshToken) {
                 $this->warn("  -> No refresh token available. User must reconnect.");
+                \App\Modules\Notifications\Push\Pushes::reconnectNeeded($connection);
                 // Notify user
                 if ($connection->business->settings?->notify_token_expiring) {
                     try {

@@ -11,6 +11,7 @@ import useAuthStore from '../../stores/authStore.js'
 import { settingsApi, platformsApi } from '../../lib/api.js'
 import PlatformIcon from '../../components/ui/PlatformIcon.jsx'
 import PostingFrequency from './PostingFrequency.jsx'
+import PushNotifications from './PushNotifications.jsx'
 
 // ── Constants ─────────────────────────────────────────────────────────────────
 
@@ -505,6 +506,11 @@ export default function SettingsPage() {
             />
           ))}
         </div>
+      </SectionCard>
+
+      {/* Push notifications, per device */}
+      <SectionCard title="Push notifications on this device" icon={Bell}>
+        <PushNotifications />
       </SectionCard>
 
       {/* Security */}

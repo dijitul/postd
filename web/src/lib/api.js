@@ -136,6 +136,15 @@ export const businessesApi = {
 }
 
 // ─── Settings endpoints ───────────────────────────────────────────────────────
+// Push notifications for this device, keyed on the subscription endpoint.
+export const pushApi = {
+  status: (endpoint) => api.get('/push', { params: endpoint ? { endpoint } : {} }),
+  subscribe: (data) => api.post('/push', data),
+  setLevel: (endpoint, level) => api.put('/push', { endpoint, level }),
+  unsubscribe: (endpoint) => api.delete('/push', { data: { endpoint } }),
+  test: (endpoint) => api.post('/push/test', { endpoint }),
+}
+
 export const settingsApi = {
   get: () => api.get('/settings'),
   update: (data) => api.put('/settings', data),
